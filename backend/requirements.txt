@@ -1,0 +1,49 @@
+# =====================================================
+# 智能分配系统后端依赖包
+# Python 3.10+
+# =====================================================
+
+# Web 框架
+fastapi==0.109.0
+uvicorn[standard]==0.27.0
+python-multipart==0.0.6
+
+# 数据库
+sqlalchemy==2.0.25
+asyncpg==0.29.0                    # PostgreSQL 异步驱动
+psycopg2-binary==2.9.9             # PostgreSQL 同步驱动
+alembic==1.13.1                    # 数据库迁移工具
+pgvector==0.2.4                    # PostgreSQL 向量扩展
+
+# 数据验证
+pydantic==2.5.3
+pydantic-settings==2.1.0
+email-validator==2.1.0
+
+# AI 服务
+zhipuai==2.0.1                     # 智谱 GLM-4 SDK
+openai==1.10.0                     # OpenAI SDK（用于 Embedding）
+numpy==1.26.3                      # 向量计算
+scikit-learn==1.4.0                # 机器学习工具
+chromadb==0.4.22                   # ChromaDB 向量数据库
+
+# 工具库
+python-dotenv==1.0.0               # 环境变量管理
+python-jose[cryptography]==3.3.0   # JWT 认证
+passlib[bcrypt]==1.7.4             # 密码加密
+httpx==0.26.0                      # HTTP 客户端
+tenacity==8.2.3                    # 重试机制
+
+# 日志与监控
+loguru==0.7.2                      # 日志库
+prometheus-fastapi-instrumentator==6.1.0  # 性能监控
+
+# 文档处理
+markitdown[pptx]==0.0.1a2          # PPT文件文本提取
+
+# 开发工具
+pytest==7.4.4                      # 测试框架
+pytest-asyncio==0.23.3             # 异步测试
+black==24.1.0                      # 代码格式化
+flake8==7.0.0                      # 代码检查
+mypy==1.8.0                        # 类型检查
